@@ -1,0 +1,17 @@
+# The channel is a placeholder. Replace it when the real channel exists.
+# The topics make no claims. Each video must get its facts from real data.
+niche: uso y ahorro de electricidad en el hogar en España
+channel: placeholder-explanatory-home-electricity
+language: es
+topics:
+  - Cómo leer la curva de consumo horario de un hogar
+  - Cómo comparar el consumo de un hogar con los precios del mercado mayorista
+  - Qué consumos del hogar se pueden mover a otras horas
+  - Cómo medir el consumo en espera de los aparatos
+formats:
+  - format: explanatory
+    durations_sec: [240, 480, 900]
+tones: [serious, neutral]
+humor_levels: [0.0, 0.1]
+visual_profile_ids: [vp_data_slides_01, vp_data_slides_02]
+publish_targets: [youtube, x]

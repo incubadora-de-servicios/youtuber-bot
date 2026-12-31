@@ -1,0 +1,19 @@
+# The channel is a placeholder. Replace it when the real channel exists.
+# The profile ids are names only. Phase 1 defines the profiles.
+niche: epic medieval fantasy music
+channel: placeholder-ambient-medieval-fantasy
+language: en
+topics:
+  - Castle hall with a burning hearth
+  - Tavern fireplace on a winter night
+  - Camp of knights around a bonfire
+  - Forest shrine in torchlight
+formats:
+  - format: ambient
+    durations_sec: [3600]
+tones: [serious]
+humor_levels: [0.0]
+music_profile_ids: [mp_epic_medieval_01, mp_epic_medieval_02]
+# An illustration with animated effects, for example a fire with moving flames.
+visual_profile_ids: [vp_illustration_fire_01, vp_illustration_fire_02]
+publish_targets: [youtube, x]
